@@ -1,0 +1,3 @@
+# Mute button
+event=button/mute.*
+action=/etc/acpi/actions/volume.sh mute

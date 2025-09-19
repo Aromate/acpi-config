@@ -1,0 +1,3 @@
+# Lid close event
+event=button/lid.*close
+action=/etc/acpi/actions/lid.sh close

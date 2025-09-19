@@ -1,0 +1,3 @@
+# XF86Display key - toggle screen on/off
+event=video/switchmode.*
+action=/etc/acpi/actions/screen-toggle.sh

@@ -1,0 +1,3 @@
+# Lid open event
+event=button/lid.*open
+action=/etc/acpi/actions/lid.sh open

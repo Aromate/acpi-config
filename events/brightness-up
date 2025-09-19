@@ -1,0 +1,3 @@
+# Brightness up button
+event=video/brightnessup.*
+action=/etc/acpi/actions/brightness.sh up

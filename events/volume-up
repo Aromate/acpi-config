@@ -1,0 +1,3 @@
+# Volume up button
+event=button/volumeup.*
+action=/etc/acpi/actions/volume.sh up
